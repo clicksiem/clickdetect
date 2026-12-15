@@ -214,6 +214,13 @@ webhooks:
 
 See [Severity levels](https://clickdetect.souzo.me/rules/#severity-levels) for details.
 
+## Contributors
+
+This is the contributors
+
+* [souzomain](https://github.com/souzomain)
+* [met0n](https://github.com/met0n)
+
 ## Release
 
 See the latest [releases and changelog](https://github.com/clicksiem/clickdetect/releases)
